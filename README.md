@@ -1,6 +1,6 @@
-# Multi-Agent AI Data Scientist
+# Multi Agent AI Data Scientist
 
-This project is a full-stack starter for a multi-agent data science platform that follows the workflow below:
+This project is a full-stack starter for a multi agent data science platform that follows the workflow below:
 
 1. Data Engineer cleans and validates the dataset.
 2. EDA Agent summarizes distributions and quality issues.
@@ -15,7 +15,7 @@ This project is a full-stack starter for a multi-agent data science platform tha
 ## Stack
 
 - Python
-- Pandas / Polars / DuckDB
+- Pandas
 - Scikit-learn / XGBoost / LightGBM
 - Optuna
 - MLflow
@@ -23,9 +23,6 @@ This project is a full-stack starter for a multi-agent data science platform tha
 - Streamlit
 - LangGraph or CrewAI
 - OpenAI-compatible LLM
-- ChromaDB / FAISS
-- PostgreSQL
-- GitHub Actions
 
 ## Project Structure
 
@@ -43,21 +40,6 @@ frontend/
   streamlit_app.py
 requirements.txt
 README.md
-```
-
-## Quick Start
-
-```bash
-python -m venv .venv
-source .venv/bin/activate  # on Windows: .venv\Scripts\activate
-pip install -r requirements.txt
-uvicorn backend.app.main:app --reload
-```
-
-Then open the Streamlit app:
-
-```bash
-streamlit run frontend/streamlit_app.py
 ```
 
 ## API
