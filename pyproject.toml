@@ -1,9 +1,0 @@
-[project]
-name = "ai-data-scientist"
-version = "0.1.0"
-description = "Multi-agent AI Data Scientist platform"
-requires-python = ">=3.9"
-dependencies = []
-
-[tool.pytest.ini_options]
-testpaths = ["tests"]
